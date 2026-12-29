@@ -41,6 +41,11 @@ Build an autonomous promotional discount agent (`cymbal-promo-agent`) for **Cymb
 - Pass 100% of held-out release verification scenarios (`tests/final_exam.json` with `pass_rate == 1.0`).
 - Deploy to Google Cloud Run (`cymbal-promo-agent`) with end-to-end Cloud Trace latency `< 3.0s`.
 
+Run the following commands in the Workspace Terminal (or ask Antigravity in chat) to download the starter workspace and register the bundled Agents CLI skills:
+gcloud storage cp gs://-starter/setup_workspace.sh /tmp/setup_workspace.sh && source /tmp/setup_workspace.sh
+cd ~/Documents/google-skills/gsp1401
+uvx google-agents-cli setup
+
 
 Scaffold and implement the agent
 In the Antigravity chat panel, send the following prompt to initialize cymbal-promo-agent using the official Agents CLI creation command, copy the starter files, and implement the agent:
